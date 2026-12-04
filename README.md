@@ -1,44 +1,74 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:414868,100:7aa2f7&height=220&section=header&text=Hello,%20World!&fontSize=60&fontColor=c0caf5&fontAlignY=36&animation=fadeIn&desc=Welcome%20in.%20Mind%20the%20snake.&descSize=18&descAlignY=56" width="100%" alt="Hello, World!"/>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=BB9AF7&center=true&vCenter=true&width=620&lines=Hello,+World!+%F0%9F%91%8B;It+works+on+my+machine+%C2%AF%5C_(%E3%83%84)_%2F%C2%AF;git+commit+-m+%22fix%22+(again);Have+you+tried+turning+it+off+and+on+again%3F;99+little+bugs+in+the+code...+%F0%9F%90%9B" alt="typing text"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=2200&pause=1800&color=F7D02C&center=true&vCenter=true&width=640&height=50&lines=CONTRIBUTION+ARCADE;INSERT+COIN"/>
+  <img alt="CONTRIBUTION ARCADE" src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&duration=2200&pause=1800&color=9A6700&center=true&vCenter=true&width=640&height=50&lines=CONTRIBUTION+ARCADE;INSERT+COIN"/>
+</picture>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sahil-wrktalk&label=visitors&color=7aa2f7&style=for-the-badge" alt="visitors"/>
-  <img src="https://img.shields.io/badge/fuel-caffeine%20%E2%98%95-e0af68?style=for-the-badge&labelColor=1a1b27" alt="fuel: caffeine"/>
-  <img src="https://img.shields.io/badge/works%20on-my%20machine-9ece6a?style=for-the-badge&labelColor=1a1b27" alt="works on: my machine"/>
-  <img src="https://img.shields.io/badge/bugs-it's%20a%20feature-f7768e?style=for-the-badge&labelColor=1a1b27" alt="bugs: it's a feature"/>
-</p>
+<br/><br/>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/pacman-contribution-graph-dark.svg"/>
+  <img alt="pac-man" src="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/pacman-contribution-graph.svg"/>
+</picture>
+<br/><samp>PAC-MAN</samp>
 
-### 🐍 Snake vs. contribution graph
+<br/><br/>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/snake.svg"/>
-    <img alt="snake eating the contribution graph" src="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/snake.svg"/>
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/galaga-contribution-graph-dark.svg"/>
+  <img alt="galaga" src="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/galaga-contribution-graph.svg"/>
+</picture>
+<br/><samp>GALAGA</samp>
 
-### 😂 Joke of the page load
+<br/><br/>
 
-<p align="center">
-  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="random dev joke"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/snake-dark.svg"/>
+  <img alt="snake" src="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/snake.svg"/>
+</picture>
+<br/><samp>SNAKE</samp>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/breakout-contribution-graph-dark.svg"/>
+  <img alt="breakout" src="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/breakout-contribution-graph.svg"/>
+</picture>
+<br/><samp>BREAKOUT</samp>
+
+<br/><br/>
 
 <details>
-<summary><b>🏆 Developer achievements (everyone has unlocked these)</b></summary>
+<summary><samp>MORE GAMES</samp></summary>
 <br/>
 
-- 🚀 Survived a Friday deploy
-- 🧘 Resolved a merge conflict without panicking
-- 🕵️ Spent 3 hours on a bug. It was a typo.
-- 🧹 Deleted more code than was written that week
-- 📦 `rm -rf node_modules && npm install` fixed it. Again.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/bomberman-contribution-graph-dark.svg"/>
+  <img alt="bomberman" src="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/bomberman-contribution-graph.svg"/>
+</picture>
+<br/><samp>BOMBERMAN</samp>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/puzzle-bobble-contribution-graph-dark.svg"/>
+  <img alt="puzzle bobble" src="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/puzzle-bobble-contribution-graph.svg"/>
+</picture>
+<br/><samp>PUZZLE BOBBLE</samp>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/minesweeper-contribution-graph-dark.svg"/>
+  <img alt="minesweeper" src="https://raw.githubusercontent.com/sahil-wrktalk/sahil-wrktalk/output/minesweeper-contribution-graph.svg"/>
+</picture>
+<br/><samp>MINESWEEPER</samp>
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,50:414868,100:1a1b27&height=120&section=footer&text=Thanks%20for%20stopping%20by&fontSize=22&fontColor=c0caf5&fontAlignY=70" width="100%" alt="footer"/>
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=sahil-wrktalk&label=coins%20inserted&color=f7d02c&style=flat-square" alt="coins inserted"/>
+
+</div>
