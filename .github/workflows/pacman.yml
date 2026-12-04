@@ -1,6 +1,6 @@
-# Redraws the contribution graph as arcade games and publishes the SVGs
-# to the `output` branch, which the README loads the images from.
-name: Arcade
+# Redraws the contribution graph as a Pac-Man game and publishes the SVGs
+# to the `output` branch, which the README loads the image from.
+name: Pac-Man
 
 on:
   schedule:
@@ -13,7 +13,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: arcade
+  group: pacman
   cancel-in-progress: true
 
 jobs:
@@ -21,26 +21,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - name: Pac-Man, Breakout, Galaga, Bomberman, Puzzle Bobble, Minesweeper
+      - name: Generate Pac-Man SVGs from the contribution graph
         uses: abozanona/pacman-contribution-graph@v5.3.2
         with:
           github_user_name: ${{ github.repository_owner }}
-          games: pacman,breakout,galaga,bomberman,puzzle-bobble,minesweeper
+          games: pacman
           hide_month_labels: "true"
-
-      - name: Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake.svg
-            dist/snake-dark.svg?palette=github-dark
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
           target_branch: output
           build_dir: dist
-          commit_message: "chore: refresh arcade"
+          commit_message: "chore: refresh pac-man"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
